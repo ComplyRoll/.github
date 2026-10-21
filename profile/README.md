@@ -14,7 +14,7 @@ ComplyRoll reads those numbers out of the dataset instead of hardcoding them, co
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [ComplyRoll](https://github.com/ComplyRoll/ComplyRoll) | The evidence compiler and CLI. Ingests CKLB, CKL, XCCDF, and ARF, emits a schema-valid Vulnerability Detail Report with a Markdown twin, and records the same work as an append-only event log it can rebuild the report from. | Pre-alpha, `v0.3.0a0` |
+| [ComplyRoll](https://github.com/ComplyRoll/ComplyRoll) | The evidence compiler and CLI. Ingests CKLB, CKL, XCCDF, ARF, SARIF, InSpec HDF, and CycloneDX JSON, emits a schema-valid Vulnerability Detail Report with a Markdown twin, and records the same work as an append-only event log it can rebuild the report from. | Pre-alpha, `v0.3.0a0` |
 
 ```bash
 pip install --pre complyroll
